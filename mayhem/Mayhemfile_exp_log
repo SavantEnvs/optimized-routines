@@ -1,0 +1,7 @@
+project: savantenvs/optimized-routines
+target: exp-log
+
+cmds:
+  - cmd: /mayhem/build/fuzz/bin/fuzz_exp_log
+    libfuzzer: true
+    timeout: 5

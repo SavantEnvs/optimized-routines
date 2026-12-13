@@ -1,0 +1,7 @@
+project: savantenvs/optimized-routines
+target: hyperbolic
+
+cmds:
+  - cmd: /mayhem/build/fuzz/bin/fuzz_hyperbolic
+    libfuzzer: true
+    timeout: 5
