@@ -1,0 +1,7 @@
+project: savantenvs/optimized-routines
+target: chksum
+
+cmds:
+  - cmd: /mayhem/build/fuzz/bin/fuzz_chksum
+    libfuzzer: true
+    timeout: 5
